@@ -1,0 +1,6 @@
+Model,Test_Accuracy
+Baseline,71
+Variant1,62.5333333333333
+Variant2,91.3333333333333
+Variant3,68.2666666666667
+MATLAB_net,45.2
